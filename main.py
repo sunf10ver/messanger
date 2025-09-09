@@ -11,7 +11,10 @@ message_db = []
 async def root():
     return {
         'endpoints': {
-            
+            'POST /user': 'создайте юзера.',
+            'GET /user': 'получает юзера.',
+            'POST /messages': 'отправляет сообщение.',
+            'GET /user/{username}': 'получает сообщение.'
         }
     }
 
